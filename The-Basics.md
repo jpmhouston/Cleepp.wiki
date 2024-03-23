@@ -1,6 +1,6 @@
 Cleepp is a menu that lives in on the right side of the menubar, its icon is a little clipboard:
 [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]\
-More about menubar icon here: [[Menu Icon State]] 
+More about menubar icon here: [[Menu Icon States]] 
 
 Cleepp's core feature is to let you copy multiple items from one document,
 then switch to another document and paste those items in the order you copied them.
@@ -28,7 +28,7 @@ It's simple to use, here's how:
 4. Repeat.\
 \
 	*When all copied items have been pasted the menu bar icon will
-	return to normal and copying and pasting will return to normal behavior.*
+	return to normal, copying and pasting will return to the normal behavior.*
 
 ---
 
