@@ -3,7 +3,7 @@ Cleepp is a menu that lives in on the right side of the menubar, its icon is a l
 More about menubar icon here [[Menu Icon State]] 
 
 Cleepp's core feature is to let you copy multiple items from one document,
-then switch to another document and paste them in sequence.
+then switch to another document and paste those items in sequence.
 
 It's simple to use, here's how:
 
@@ -19,13 +19,14 @@ It's simple to use, here's how:
 3. In your target document paste using the special Cleepp shortcut
 <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>V</kbd>.\
 \
-	*Between each paste the clipboard will automatically advance to the next
-	item that was copied in order and the number in the menu bar icon will decrement.*
+	*The **first** thing you copied will be the first thing pasted.
+	The clipboard will automatically advance to the next one
+	and the number in the menu bar icon will decrement.*
 
 4. Repeat.\
 \
-	*When all copied items have been pasted, upon which the menu bar icon will
-	return to normal, and copying and pasting will return to normal behavior.*
+	*When all copied items have been pasted the menu bar icon will
+	return to normal and copying and pasting will return to normal behavior.*
 
 ---
 
