@@ -1,0 +1,19 @@
+1. In your source document window(s) copy using the special Cleepp shortcut
+<kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>C</kbd>.\
+\
+	*The menu bar icon will change and get a number 1 added beside it*
+
+2. Repeat.\
+\
+	*The number in the menu bar icon will increment with each item copied.*
+
+3. In your target document window paste using the special  Cleepp shortcut
+<kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>V</kbd>.\
+\
+	*Between each paste the clipboard will automatically advance to the next
+	item that was copied in order and the number in the menu bar icon will decrement.*
+
+4. Repeat.\
+\
+	*When all copied items have been pasted, upon which the menu bar icon will
+	return to normal, and copying and pasting will return to normal behavior.*
