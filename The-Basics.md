@@ -10,12 +10,13 @@ It's simple to use, here's how:
 1. In your source document copy using the special Cleepp shortcut
 <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>C</kbd>.\
 \
-	*The menu bar icon will highlight and get a number 1 added beside it*
+	*The menu bar icon will highlight and get a number 1 added beside it.*
 
 2. Repeat.\
 \
-	*The number in the menu bar icon will increment with each item copied.\
-	You can copy items from any document in any app, they don't have to be from the same place.*
+	*The number in the menu bar icon will increment with each item copied.
+	You can copy items from any document in any app, they don't have to be
+	from the same place.*
 
 3. In your target document paste using the special Cleepp shortcut
 <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>V</kbd>.\
@@ -31,6 +32,5 @@ It's simple to use, here's how:
 
 ---
 
-Previous: [[About Cleepp for macOS|Home]]
-
+Previous: [[About Cleepp for macOS|Home]]\
 Next: [[Beyond The Basics]]
