@@ -1,7 +1,12 @@
+Cleepp is a menu that lives in on the right side of the menubar, its icon is a little clipboard:
+[[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]
+
+More about menubar icon here [[Menu Icon State]] 
+
 1. In your source document window(s) copy using the special Cleepp shortcut
 <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>C</kbd>.\
 \
-	*The menu bar icon will change and get a number 1 added beside it*
+	*The menu bar icon will highlight and get a number 1 added beside it*
 
 2. Repeat.\
 \
