@@ -1,8 +1,3 @@
-Cleepp is a menu that lives in on the right side of the menubar, its icon is a little clipboard:
-[[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]
-
-More about menubar icon here [[Menu Icon State]] 
-
 There are a few other ways you can use the multi-clipboard feature besides the Cleepp shortcut keys:
 
 - You may click the Cleepp menu bar icon with <kbd>CONTROL (^)</kbd> pressed
