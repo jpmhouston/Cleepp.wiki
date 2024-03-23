@@ -1,4 +1,4 @@
-Cleepp is a menu that lives in on the right side of the menubar, its icon is a clipboard [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]
+Cleepp is a menu that lives in on the right side of the menubar, its icon is a little clipboard: [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]
 
 Here's a few other ways you can use Cleepp besides the Cleepp shortcut keys:
 
