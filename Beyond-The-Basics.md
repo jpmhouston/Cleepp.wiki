@@ -1,16 +1,19 @@
-Cleepp is a menu that lives in on the right side of the menubar, its icon is a little clipboard:\
-More about menubar icon here [[Menu Icon State]] [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]
+Cleepp is a menu that lives in on the right side of the menubar, its icon is a little clipboard:
+[[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]\
+When you're using Cleepp's multi-clipboard feature it will have a number beside it.
 
-Here's a few other ways you can use Cleepp besides the Cleepp shortcut keys:
+More about menubar icon here [[Menu Icon State]] 
+
+There are a few other ways you can use the multi-clipboard feature besides the Cleepp shortcut keys:
 
 - You may click the Cleepp menu bar icon with <kbd>CONTROL (^)</kbd> pressed
-to start collecting a set of clipboard items, or choose the "Start Collecting" item in the Cleepp menu.
+to start collecting a set of clipboard items, or choose the "Start Collecting" items in the Cleepp menu.
 See [Special Menu Icon Actions](#special-menu-icon-actions) and 
 [Menu Items](#menu-items) below.
 
 - Once you've started collecting a set of clipboard items, you may use you're
 application's normal Copy or Cut command instead of the special Cleepp shortcut
-to copy more and they'll still be added to the collected set of item.
+to copy more and they'll still be added to the collected set of items.
 
 - You can return to normal clipboard behavior by again clicking the Cleepp menu bar icon
 with <kbd>CONTROL (^)</kbd> pressed, or using the "Cancel Collecting / Replaying" menu item.
