@@ -1,6 +1,5 @@
 Cleepp is a menu that lives in on the right side of the menubar, its icon is a little clipboard:
-[[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]\
-When you're using Cleepp's multi-clipboard feature it will have a number beside it.
+[[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]
 
 More about menubar icon here [[Menu Icon State]] 
 
@@ -28,8 +27,7 @@ and the "Cancel Collecting / Replaying" menu item changes into
 "Advance Replay to Next Item".
 
 - While in the middle of pasting, you are still able to copy more.
-The clipboard item will be added to the set of menu items as normal and will get pasted last,
-the number in the menu bar icon will increment.
+The clipboard item will be added to the set of menu items as normal and will get pasted last.
 
 ---
 
