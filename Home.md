@@ -1,3 +1,5 @@
+# About Cleepp for macOS
+
 [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/Cleepp%20GitHub%20logo.gif|alt=Cleep_logo]]
 
 Cleepp is a menu bar utility for macOS that adds the ability to copy multiple items and then paste them in order elsewhere.
