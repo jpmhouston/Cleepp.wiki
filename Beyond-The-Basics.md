@@ -6,18 +6,24 @@ set of items you want in the source document(s), and then paste them when you wa
 the clipboard returns to normal.
 
 *So only use Cleepp's special keyboard shortcuts when you're copying and pasting
-a set of items with the multi-clipboard feature.*
+a set of items with the multi-clipboard feature. For this first version of Cleepp,
+when in "collecting/replaying mode" if you get side tracked, copy and paste won't
+work as normal, you must cancel out of that mode instead.*
 
-If you've copied the wrong thing, you don't need to start over. It *is* possible to
-delete it from the set of items you've copied, see [[Special Menu Icon Actions]].
-It is also possible to abandon the items you have collected and yet to paste, see below.
+You may also wish to cancel if you've changed you mind about pasting all of the
+items you copied. Cancelling is done with one of the menu items or a quicker way,
+see below.
 
-While in "collecting/replaying mode", after pasting some of what you've collected
-it *is* possible to go back and copy more. Those items copied will get added to the
-end and will become the last item to paste.
+*However, if you've found you've copied the wrong thing, you perhaps *don't* need
+to cancel and start over. It *is* possible to delete an item from the set
+that you've copied, see [[Special Menu Icon Actions]].*
 
-There are a few other ways you can use the multi-clipboard feature besides the
-Cleepp keyboard shortcuts:
+Also, while in "collecting/replaying mode", after pasting some of what you've
+collected it *is* possible to go back and copy more. Those items copied will
+get added to the end and will become the last item to paste.
+
+Here are a additional ways to use Cleepp and its multi-clipboard feature beyond
+the Cleepp keyboard shortcuts:
 
 - You may click the Cleepp menu bar icon with <kbd>CONTROL (^)</kbd> pressed
 to start collecting a set of clipboard items, or choose the "Start Collecting" items in the Cleepp menu.
