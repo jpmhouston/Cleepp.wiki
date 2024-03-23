@@ -1,9 +1,13 @@
 Cleepp is a menu that lives in on the right side of the menubar, its icon is a little clipboard:
-[[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]
-
+[[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]\
 More about menubar icon here [[Menu Icon State]] 
 
-1. In your source document window(s) copy using the special Cleepp shortcut
+Cleepp's core feature is to let you copy multiple items from one document,
+then switch to another document and paste them in sequence.
+
+It's simple to use, here's how:
+
+1. In your source document copy using the special Cleepp shortcut
 <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>C</kbd>.\
 \
 	*The menu bar icon will highlight and get a number 1 added beside it*
@@ -12,7 +16,7 @@ More about menubar icon here [[Menu Icon State]]
 \
 	*The number in the menu bar icon will increment with each item copied.*
 
-3. In your target document window paste using the special  Cleepp shortcut
+3. In your target document paste using the special Cleepp shortcut
 <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>V</kbd>.\
 \
 	*Between each paste the clipboard will automatically advance to the next
