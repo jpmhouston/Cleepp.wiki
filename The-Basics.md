@@ -17,3 +17,8 @@
 \
 	*When all copied items have been pasted, upon which the menu bar icon will
 	return to normal, and copying and pasting will return to normal behavior.*
+
+---
+
+Previous: [[About Cleepp for macOS|Home]]
+Next: [[Beyond The Basics]]
