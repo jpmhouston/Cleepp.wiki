@@ -5,8 +5,8 @@ the clipboard enters a special "collecting/replaying mode". After you copy the
 set of items you want in the source document(s), and then paste them when you want to,
 the clipboard returns to normal.
 
-**So only use Cleepp's special shortcuts when you're copying and pasting a set of items
-with the multi-clipboard feature.**
+*So only use Cleepp's special shortcuts when you're copying and pasting a set of items
+with the multi-clipboard feature.*
 
 If you've copied the wrong thing, you don't need to start over. It *is* possible to
 delete it from the set of items you've copied, see [[Special Menu Icon Actions]].
