@@ -12,7 +12,7 @@ work as normal, you must cancel out of that mode instead.*
 
 You may also wish to cancel if you've changed you mind about pasting all of the
 items you copied. Cancelling is done with one of the menu items
-(and there's a quicker way), see below.
+(or the quicker way), see below.
 
 *However, if you've found you've copied the wrong thing, you perhaps *don't* need
 to cancel and start over. It *is* possible to delete an item from the set
