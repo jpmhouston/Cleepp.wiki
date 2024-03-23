@@ -32,5 +32,5 @@ It's simple to use, here's how:
 
 ---
 
-Previous: [[About Cleepp for macOS|Home]]\
+Previous: [[About Cleepp for macOS]]\
 Next: [[Beyond The Basics]]
