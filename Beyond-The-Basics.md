@@ -2,8 +2,6 @@ There are a few other ways you can use the multi-clipboard feature besides the C
 
 - You may click the Cleepp menu bar icon with <kbd>CONTROL (^)</kbd> pressed
 to start collecting a set of clipboard items, or choose the "Start Collecting" items in the Cleepp menu.
-See [Special Menu Icon Actions](#special-menu-icon-actions) and 
-[Menu Items](#menu-items) below.
 
 - Once you've started collecting a set of clipboard items, you may use you're
 application's normal Copy or Cut command instead of the special Cleepp shortcut
@@ -24,8 +22,9 @@ and the "Cancel Collecting / Replaying" menu item changes into
 - While in the middle of pasting, you are still able to copy more.
 The clipboard item will be added to the set of menu items as normal and will get pasted last.
 
+See also [[Special Menu Icon Actions]] and [[Menu Items]].
+
 ---
 
-Previous: [[The Basics]]
-
-Next: [[The Cleepp Menu]]
+Previous: [[The Basics]]\
+Next: [[Menu Icon States]]
