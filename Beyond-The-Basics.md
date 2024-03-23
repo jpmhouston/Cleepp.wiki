@@ -5,7 +5,7 @@ the clipboard enters a special "collecting/replaying mode". After you copy the
 set of items you want in the source document(s), and then paste them when you want to,
 the clipboard returns to normal.
 
-  - *So only use Cleepp's special keyboard shortcuts when you're copying and pasting
+> *So only use Cleepp's special keyboard shortcuts when you're copying and pasting
 a set of items with the multi-clipboard feature. For this first version of Cleepp,
 when in "collecting/replaying mode" if you get side tracked, copy and paste won't
 work as normal, you must cancel out of that mode instead.*
@@ -14,7 +14,7 @@ You may also wish to cancel if you've changed you mind about pasting all of the
 items you copied. Cancelling is done with one of the menu items
 (or the quicker way), see below.
 
-  - *However, if you've found you've copied the wrong thing, you perhaps *don't*
+> *However, if you've found you've copied the wrong thing, you perhaps *don't*
 need to cancel and start over. It *is* possible to delete an item from the set
 that you've copied, see [[Special Menu Icon Actions]].*
 
