@@ -6,7 +6,7 @@ Clicking with these modifiers pressed will have the effects described below
 \
     If currently collecting or replaying menu items then this will instead cancel
 "collecting/replaying mode" and return the clipboard to its normal behaviour.
-See also **Start Collecting** in [[Menu Items]].\
+See also **Start Collecting** in [[Menu Items]].
 
 - With <kbd>CONTROL (^)</kbd> + <kbd>OPTION (⌥)</kbd> pressed:
 have Cleepp ignore the next item copied to the clipboard.\
