@@ -23,4 +23,4 @@ or having used arrow-keys to highlight it.
 ---
 
 Previous: [[Menu Items]]\
-Next: [[Expanded Clipboard History]]
+Next: [[Expanded Menu]]
