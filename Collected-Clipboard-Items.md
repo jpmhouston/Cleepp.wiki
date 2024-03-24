@@ -13,8 +13,8 @@ of the history.)
 
 Also available when clipboard items have been collected:
 
-- **Cancel Collecting / Replaying** and will *exit* "collecting/replaying mode",
-as mentioned in [[Menu Items]].
+- **Cancel Collecting / Replaying** and will return the clipboard to its
+normal behavior, as mentioned in [[Menu Items]].
 
 - **Delete History Item** is available for use via its keyboard shortcut
 COMMAND (⌘) + DELETE (⌫) when mousing over one of the clipboard items,
