@@ -1,4 +1,4 @@
-> Reminder: this feature is only available after purchasing the bonus features in the Mac App Store version of Cleepp 
+> Reminder: these features are only available after purchasing the bonus features in the Mac App Store version of Cleepp 
 
 ### Full History in the Expanded Menu
 
