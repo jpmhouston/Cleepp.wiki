@@ -6,9 +6,11 @@ it's source code on GitHub, for sending support email, and for opening the Intro
 - **Start Collecting** to start a set of copies. It will put the clipboard into
 "collecting/replaying mode".\
 \
-When already in "collecting/replaying mode"
+When already in "collecting/replaying mode" this menu item will be replaced by
+**Cancel Collecting / Replaying** and will *exit* "collecting/replaying mode".
 \
-Clicking the menu icon with <kbd>CONTROL (^)</kbd> pressed does the same thing.
+Clicking the menu icon with <kbd>CONTROL (^)</kbd> pressed does the same thing,
+toggling between the special clipboard mode and normal.
 
 - **Copy & Collect** will enter "collecting/replaying mode" if it isn't already,
 and tell the frontmost application to perform a copy. The default shortcut
