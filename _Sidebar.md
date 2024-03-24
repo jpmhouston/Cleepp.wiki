@@ -7,7 +7,7 @@
   <li>[[Menu Icon States]]</li>
   <li>[[Special Menu Icon Actions]]</li>
   <li>[[Menu Items]]</li>
-  <li>[[Replay Clipboard Items]]</li>
+  <li>[[Collected Clipboard Items]]</li>
   <li>[[Expanded Clipboard History]]</li>
   </ul>
 </li>
