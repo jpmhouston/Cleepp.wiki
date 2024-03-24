@@ -1,12 +1,24 @@
-> Reminder: these menu items are only available after purchasing the
+> Reminder: these features are only available after purchasing the
 bonus features in the Mac App Store version of Cleepp.
+
+The basic Cleepp menu gets these additional features:
 
 - **Paste All** will automatically paste each item to be replayed
 all at once.\
 \
+This item is available when in "collecting/replaying mode" instead
+of pasting one item at a time until reaching the most recently
+copied item, using **Paste All** will paste them all one after
+the other.\
+\
 With <kbd>OPTION (⌥)</kbd> pressed the menu item changes to
 **Paste Multiple...*** and will first show an alert allowing you to
-enter the number of items to automatically paste instead of all them.
+enter the number of items to automatically paste.\
+\
+*Try using this to reorder sentences or paragraphs within the same
+document: use **Start Collecting** then Cut the parts you want
+reordered in the order you want them to end up in. Then use
+**Paste All***.
 
 - **Undo Last Copy** will undo an item accidentally copied to the clipboard.\
 \
