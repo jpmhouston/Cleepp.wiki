@@ -27,7 +27,7 @@ Also, clicking the clicking the menu bar icon with <kbd>OPTION (⌥)</kbd> press
 will opens the expanded Cleepp menu, which also includes recent history of
 everything on the clipboard. This gives you some features for replaying past items
 from the recent clipboard history.
-See [[Expanded Clipboard History Items]] and [[Start Replaying From History]].
+See [[Expanded Menu]] and [[Start Replay From History]].
 
 ---
 
