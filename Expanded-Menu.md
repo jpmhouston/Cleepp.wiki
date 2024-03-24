@@ -36,7 +36,7 @@ is not global and will only work when the Cleepp menu is open.\
 \
     *If you're wanting to delete a record of sensitive data you may have copied,
 consider instead temporarily pausing Cleepp's monitoring of the clipboard
-in the first place, see [Ignore Copied Items](#ignore-copied-items) below*
+in the first place, see [[Special Menu Icon Actions]] and [[Ignore Custom Copy Types]].*
 
 The number of history items displayed in the menu can be changed in the settings
 window, see [[Settings]].
