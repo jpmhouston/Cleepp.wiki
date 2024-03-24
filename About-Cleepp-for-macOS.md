@@ -12,7 +12,7 @@ Cleepp works on macOS Mojave 10.14 or higher. It is a fast native application, i
 - [Download latest release on GitHub](https://github.com/jpmhouston/Cleepp/releases/download/v0.8.5/Cleepp.0.8.5.simplified.zip)
 - [All releases on GitHub](https://github.com/jpmhouston/Cleepp/releases)
 
-I humbly ask for your consideration of support, to myself by way of the in-app purchase of the App Store version, or with a [tip at buymeacoffee.com](https://www.buymeacoffee.com/bananameterlabs). *Also please consider supporting the original authors of [Maccy](https://maccy.app/) with a [donation at buymeacoffee.com](https://www.buymeacoffee.com/p0deje).*
+I humbly ask for your consideration of support, to myself by way of the in-app purchase of the App Store version, or with a [tip at buymeacoffee.com](https://www.buymeacoffee.com/bananameterlabs). *Also please consider supporting the original authors of [Maccy](https://maccy.app/) with a donation to them, also at [buymeacoffee.com](https://www.buymeacoffee.com/p0deje).*
 
 ---
 
