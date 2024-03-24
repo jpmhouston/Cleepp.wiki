@@ -16,3 +16,8 @@ When the Cleepp menu has the disabled clipboard icon, the clipboard will not be
 monitored:&ensp;
 [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.disabled.png|alt=Disabled Icon]]\
 See [[Ignore Copied Items]].
+
+---
+
+Previous: [[Beyond the Basics]]\
+Next: [[Special Menu Icon Actions]]
