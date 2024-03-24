@@ -19,7 +19,7 @@
   </ul></li>
 <li>[[Advanced]]
   <ul>
-  <li>[[Ignore Copied Items]]</li>
+  <li>[[Turn Off Clipboard Monitoring]]</li>
   <li>[[Ignore Custom Copy Types]]</li>
   </ul></li>
 </ul>
