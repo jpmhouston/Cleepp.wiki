@@ -3,4 +3,4 @@ Coming soon.
 ---
 
 Previous: [[Bonus Feature Menu Items]]\
-Next: [[Additional History Features]]
+Next: [[More Expanded Menu Features]]
