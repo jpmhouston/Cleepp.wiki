@@ -2,5 +2,5 @@ Coming soon.
 
 ---
 
-Previous: [[Start Replaying From History]]\
+Previous: [[Start Replay From History]]\
 Next: [[Advanced]]
