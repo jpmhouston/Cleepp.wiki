@@ -1,9 +1,9 @@
-Most users won't need to use these features.
+Most users won't need to use these features. They 
 
-[[Ignore Copied Items]]
-[[Ignore Custom Copy Types]]
+- [[Turn Off Clipboard Monitoring]]
+- [[Ignore Custom Copy Types]]
 
 ---
 
 Previous: [[More Expanded Menu Features]]\
-Next: [[Ignore Custom Copy Types]]
+Next: [[Turn Off Clipboard Monitoring]]
