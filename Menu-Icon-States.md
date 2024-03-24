@@ -12,10 +12,9 @@ items:&ensp;
 [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/list.clipboard.fill.png|alt=Collecting/Replaying Icon]]\
 The number collected and yet to be pasted will be to its left.
 
-The Cleepp menu has the disabled clipboard icon either when you've disabled clipboard
-monitoring or the app is just busy temporarily:&ensp;
+The Cleepp menu has the disabled clipboard icon when you've disabled clipboard monitoring:&ensp;
 [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.disabled.png|alt=Disabled Icon]]\
-See [[Special Menu Icon Actions]] and [[Turn Off Clipboard Monitoring]].
+and also when or the app is just busy temporarily. See [[Special Menu Icon Actions]] and [[Turn Off Clipboard Monitoring]].
 
 ---
 
