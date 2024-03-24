@@ -14,11 +14,11 @@ the other for you.\
 *Try using this to reorder sentences or paragraphs within the same
 document: use **Start Collecting** then Cut the parts you want
 reordered in the order you want them to end up in. Then use
-**Paste All***.
+**Paste All***.\
 \
 With <kbd>OPTION (⌥)</kbd> pressed the menu item changes to
 **Paste Multiple...*** and will first show an alert allowing you to
-enter the number of items to automatically paste.\
+enter the number of items to automatically paste.
 
 - **Undo Last Copy** will undo an item accidentally copied to the clipboard.\
 \
