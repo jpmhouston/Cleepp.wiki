@@ -25,6 +25,8 @@ clipboard and you can use your application's normal Paste command to paste it.
 - You can delete a history item. Mouse over, or use arrow-keys to highlight it,
 then press <kbd>COMMAND (⌘)</kbd> + <kbd>DELETE (⌫)</kbd>.
 
+The expanded menu also adds this menu item:
+
 - **Clear History...** use this menu item to completely empty the saved
 clipboard history. If currently collecting clipboard items, then all such items
 will also be cleared and clipboard behavior will return to normal.
