@@ -19,3 +19,8 @@ as mentioned in [[Menu Items]].
 - **Delete History Item** is available for use via its keyboard shortcut
 COMMAND (⌘) + DELETE (⌫) when mousing over one of the clipboard items,
 or having used arrow-keys to highlight it.
+
+---
+
+Previous: [[Menu Items]]\
+Next: [[Expanded Clipboard History]]
