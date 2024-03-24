@@ -12,7 +12,7 @@ See also **Start Collecting** in [[Menu Items]].\
 have Cleepp ignore the next item copied to the clipboard.\
 \
     You may want to do this if you're dealing with sensitive data and prefer no
-record of it be saved. See also [[Ignore Copied Items]].
+record of it be saved. See also [[Turn Off Clipboard Monitoring]].
 
 - With <kbd>SHIFT (⇧)</kbd> + <kbd>CONTROL (^)</kbd> + <kbd>OPTION (⌥)</kbd> pressed:
 have Cleepp begin ignoring all items copied to the clipboard.\
