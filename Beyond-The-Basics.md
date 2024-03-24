@@ -39,7 +39,7 @@ to copy more and they'll still be added to the collected set of items.\
 
 - You can exit "collecting/replaying mode", discarding the set of copies made, and
 return to normal clipboard behavior by again clicking the Cleepp menu bar icon
-with <kbd>CONTROL (^)</kbd> pressed, or using the "Cancel Collecting / Replaying"
+with <kbd>CONTROL (^)</kbd> pressed, or using the **Cancel Collecting / Replaying**
 menu item.
 
 - You *do* need to paste using the Cleepp keyboard shortcut
@@ -50,8 +50,8 @@ current item in the sequence multiple times, or if you need to use a special
 paste command in your application (eg. "Paste and Match Style").\
 \
 To then advance manually, hold <kbd>OPTION (⌥)</kbd> down with the Cleepp menu
-showing and the "Cancel Collecting / Replaying" menu item changes into
-"Advance Replay to Next Item".
+showing and the **Cancel Collecting / Replaying** menu item changes into
+**Advance Replay to Next Item**.
 
 See also [[Special Menu Icon Actions]] and [[Menu Items]].
 
