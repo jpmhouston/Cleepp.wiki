@@ -21,8 +21,8 @@ As normal, each paste with Cleepp's shortcut will advance to
 the item above and when the topmost item has been pasted
 copying and pasting will return to normal behavior.\
 \
-*But when using replay from history, it's common for there to be
-more items in the history above all items you intend to paste.*\
+*Note: when using this feature, it's likely there are more
+more items in the history above the last you intend to paste.
 As mentioned in [[Beyond the Basics]], you can cancel replaying mode
 after pasting the last item you want to paste by either clicking the
 Cleepp menu bar icon with <kbd>CONTROL (^)</kbd> pressed, or
