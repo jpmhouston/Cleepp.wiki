@@ -15,7 +15,7 @@ The number collected and yet to be pasted will be to its left.
 When the Cleepp menu has the disabled clipboard icon, the clipboard will not be
 monitored:&ensp;
 [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.disabled.png|alt=Disabled Icon]]\
-See [[Ignore Copied Items]].
+See [[Turn Off Clipboard Monitoring]].
 
 ---
 
