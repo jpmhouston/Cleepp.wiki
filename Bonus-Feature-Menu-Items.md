@@ -31,7 +31,7 @@ But on the occasion where you were trying to replace a selection,
 and also it's time consuming to select again the content you had
 previously copied, **Undo Last Copy** can easily revert to the
 previous clipboard item as if your accidental Copy never happened.
-It also removes the accidentally copied item from the collected item
+It also removes the accidentally copied item from the menu
 when in "collecting/replying mode", or from the history, see
 [[Expanded Menu]].
 
