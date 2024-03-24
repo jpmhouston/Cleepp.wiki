@@ -13,8 +13,7 @@
 <li>[[Settings]]</li>
 <li>[[Bonus Features for the Mac App Store Version]]
   <ul>
-  <li>[[Undo Last Copy]]</li>
-  <li>[[Paste All]]</li>
+  <li>[[Bonus Feature Menu Items]]</li>
   <li>[[Start Replaying From History]]</li>
   <li>[[More Expanded Menu Features]]</li>
   </ul></li>
