@@ -22,7 +22,7 @@ to find a specific item within the menu, or not shown in the menu but
 still within the saved history. You can then select an item to again
 put that in the clipboard for copying, or select with
 <kbd>OPTION (⌥)</kbd> pressed to start replaying all the items from
-that one forward, see [[Start Replay From History]].
+that one forward, see [[Expanded Menu]] and [[Start Replay From History]].
 
 ---
 
