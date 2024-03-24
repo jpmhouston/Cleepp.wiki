@@ -14,7 +14,7 @@
 <li>[[Bonus Features for the Mac App Store Version]]
   <ul>
   <li>[[Bonus Feature Menu Items]]</li>
-  <li>[[Start Replaying From History]]</li>
+  <li>[[Start Replay From History]]</li>
   <li>[[More Expanded Menu Features]]</li>
   </ul></li>
 <li>[[Advanced]]
