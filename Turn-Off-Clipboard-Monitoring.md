@@ -35,4 +35,4 @@ to normal.
 ---
 
 Previous: [[Advanced]]\
-Next: [[Ignore Custom Item Types]]
+Next: [[Ignore Custom Copy Types]]
