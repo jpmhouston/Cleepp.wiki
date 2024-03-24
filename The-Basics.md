@@ -1,4 +1,4 @@
-Cleepp is a menu that lives in on the right side of the menubar, its icon is a little clipboard:
+Cleepp is a menu that lives in on the right side of the menubar, its icon is a little clipboard:&ensp;
 [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]\
 More about menubar icon here: [[Menu Icon States]] 
 
@@ -29,6 +29,10 @@ It's simple to use, here's how:
 \
 	*When all copied items have been pasted the menu bar icon will
 	return to normal, copying and pasting will return to the normal behavior.*
+
+The only other important detail is that Cleepp needs permission to control your computer: to monitor the clipboard and instruct the frontmost application to copy or paste. When running the application for the first time an Intro window will guide you through this process.
+
+That's all you really need to know. Feel free to install it and dive right in rather than reading any further!
 
 ---
 
