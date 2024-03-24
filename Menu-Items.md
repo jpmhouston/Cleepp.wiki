@@ -32,3 +32,8 @@ is not global and will only work when the Cleepp menu is open.
 the clipboard.
 The shortcut for this menu item, <kbd>COMMAND (⌘)</kbd> + <kbd>Q</kbd>
 is not global and will only work when the Cleepp menu is open.
+
+---
+
+Next: [[Collected Clipboard Items]]\
+Previous: [[Special Menu Icon Actions]]
