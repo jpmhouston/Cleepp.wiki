@@ -1,4 +1,4 @@
-These following extra features are unavailable for versions downloaded from GitHub, and unlocked by the "Bonus Features" in-app purchase in downloads from the Mac App Store. Purchases can be made in the Settings window, see [[Settings].
+These following extra features are unavailable for versions downloaded from GitHub, and unlocked by the "Bonus Features" in-app purchase in downloads from the Mac App Store. Purchases can be made in the Settings window, see [[Settings]].
 
 These features include:
 - [[Undo Last Copy|Bonus Feature Menu Items]]
