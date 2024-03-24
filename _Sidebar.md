@@ -9,6 +9,18 @@
   <li>[[Menu Items]]</li>
   <li>[[Collected Clipboard Items]]</li>
   <li>[[Expanded Menu]]</li>
-  </ul>
+  </ul></li>
 <li>[[Settings]]</li>
-</li>
+<li>[[Bonus Features for the Mac App Store Version]]
+  <ul>
+  <li>[[Undo Last Copy]]</li>
+  <li>[[Paste All]]</li>
+  <li>[[Start Replaying From History]]</li>
+  <li>[[More Expanded Menu Features]]</li>
+  </ul></li>
+<li>[[Advanced]]
+  <ul>
+  <li>[[Ignore Copied Items]]</li>
+  <li>[[Ignore Custom Copy Types]]</li>
+  </ul></li>
+</ul>
