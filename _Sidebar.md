@@ -8,6 +8,7 @@
   <li>[[Special Menu Icon Actions]]</li>
   <li>[[Menu Items]]</li>
   <li>[[Collected Clipboard Items]]</li>
-  <li>[[Expanded Clipboard History]]</li>
+  <li>[[Expanded Menu]]</li>
   </ul>
+<li>[[Settings]]</li>
 </li>
