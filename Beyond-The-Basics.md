@@ -1,9 +1,10 @@
 When using the Cleepp's keyboard shortcuts
 <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>C</kbd>
 and <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>V</kbd>
-the clipboard enters a special "collecting/replaying mode". After you copy the
-set of items you want in the source document(s), and then paste them when you want to,
-the clipboard returns to normal.
+the clipboard enters a special "collecting/replaying mode" where items you copy
+get stored, then when you paste them one-at-a-time they replay the same order.
+After you copy a set of items and then paste them all, the clipboard returns to
+normal.
 
 > *So only use Cleepp's special keyboard shortcuts when you're copying and pasting
 a set of items with the multi-clipboard feature. For this first version of Cleepp,
