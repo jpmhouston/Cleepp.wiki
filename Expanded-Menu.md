@@ -5,9 +5,9 @@ expanded menu which also includes recent history of everything on the clipboard:
 
 When collecting and replaying a set of clipboard items, the item to be pasted
 next will probably not be at the bottom but will still be indicated by the
-badge "replay from here".
-(When running macOS versions before 14.0 Sonoma, this item will instead be
-indicated by an underline)
+badge "replay from here". There will also be a separator between this and
+the previous clipboard items below it. (When running macOS versions before
+14.0 Sonoma, this item won't get this badge but still have a separator line)
 
 > *This expanded menu give a simplified set of features from the open source
 project [Maccy](https://maccy.app). For a more full featured set of features,
