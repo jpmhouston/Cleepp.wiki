@@ -9,7 +9,7 @@ Cleepp needs permission to control your computer: to monitor the clipboard and i
 Cleepp works on macOS Mojave 10.14 or higher. It is a fast native application, is local only and never shares your clipboard history with anyone or transmits them to any online servers, is open source, and free to download on GitHub or the Mac App Store. (The App Store version has some additional features unlocked an in-app purchase)
 
 - [Download from Mac App Store](http://bananameter.lol)
-- [Download latest release on GitHub](https://github.com/jpmhouston/Cleepp/releases/download/v0.8.5/Cleepp.0.8.5.simplified.zip)
+- [Download latest release on GitHub](https://github.com/jpmhouston/Cleepp/releases/download/v0.9.4/Cleepp.0.9.4.zip)
 - [All releases on GitHub](https://github.com/jpmhouston/Cleepp/releases)
 
 I humbly ask for your consideration of support, to myself by way of the in-app purchase of the App Store version, or with a [tip at buymeacoffee.com](https://www.buymeacoffee.com/bananameterlabs). *Also please consider supporting the original authors of [Maccy](https://maccy.app/) with a donation to them at their buymeacoffee [page](https://www.buymeacoffee.com/p0deje).*
