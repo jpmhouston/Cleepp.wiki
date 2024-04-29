@@ -1,6 +1,6 @@
 ## Mac Batch Clipboard
 
-Batch Clipboard is a menu bar utility for macOS that adds the ability to copy multiple items and then paste them in order elsewhere.
+Mac Batch Clipboard is a menu bar utility for macOS that adds the ability to copy multiple items and then paste them in order elsewhere.
 
 Mac Batch Clipboard is derived from the open source clipboard manager Maccy, for a great full-featured Mac clipboard manager check it out [here](https://maccy.app/). Batch Clipboard’s aim however is to be less complex and focus on its core multi-clipboard feature. [[How it works|The Batch Clipboard Basics]].
 
