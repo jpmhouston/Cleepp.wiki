@@ -1,4 +1,4 @@
-When using the Batch Clipboard's keyboard shortcuts
+When using the Batch Clipboard keyboard shortcuts
 <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>C</kbd>
 and <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>V</kbd>
 the clipboard enters a new *batch mode* where items you copy
@@ -16,7 +16,7 @@ items you copied. Cancelling is done with one of the menu items
 
 > *However, if you've found you've copied the wrong thing, you perhaps *don't*
 need to cancel and start over. It *is* possible to delete an item from the set
-that you've copied, see [[Special Batch Clipboard Menu Icon Actions]].*
+that you've copied, see [[Special Menu Icon Actions|Special Batch Clipboard Menu Icon Actions]].*
 
 Also, while in *batch mode*, after pasting some of what you've
 collected you're free to go back and copy more. Those items copied will
@@ -54,9 +54,9 @@ down when the Batch Clipboard menu open and the
 **Cancel Collecting / Replaying** menu item changes into
 **Advance Replay to Next Item**.
 
-See also [[Special Batch Clipboard Menu Icon Actions]] and [[Batch Clipboard Menu Items]].
+See also [[Special Menu Icon Actions|Special Batch Clipboard Menu Icon Actions]] and [[Menu Items|Batch Clipboard Menu Items]].
 
 ---
 
-Previous: [[The Batch Clipboard Basics]]\
-Next: [[Batch Clipboard Menu Icon States]]
+Previous: [[The Basics|The Batch Clipboard Basics]]\
+Next: [[Menu Icon States|Batch Clipboard Menu Icon States]]
