@@ -1,4 +1,4 @@
-!*[[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/Cleepp%20GitHub%20logo.gif|alt=Cleep_logo]]*!
+<!*[[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/Cleepp%20GitHub%20logo.gif|alt=Cleep_logo]]*!>
 ## Mac Batch Clipboard
 
 Batch Clipboard is a menu bar utility for macOS that adds the ability to copy multiple items and then paste them in order elsewhere.
@@ -17,4 +17,4 @@ I humbly ask for your consideration of support, to myself by way of the in-app p
 
 —
 
-Next: [[The Batch Clipboard Basics]]
+Next: [[The Basics|The Batch Clipboard Basics]]
