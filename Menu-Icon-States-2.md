@@ -13,9 +13,9 @@ The number collected and yet to be pasted will be to its left.
 
 The Batch Clipboard menu has the disabled icon when you’ve disabled clipboard monitoring:&ensp;
 [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.disabled.png|alt=Disabled Icon]]\
-See [[Special Menu Icon Actions|Special Batch Clipboard Menu Icon Actions]] and [[Turn Off Clipboard Monitoring|Turn Off Batch Clipboard Monitoring]].
+See [[Special Menu Icon Actions|Special Menu Icon Actions 2]] and [[Turn Off Clipboard Monitoring|Turn Off Monitoring 2]].
 
 —
 
-Previous: [[Beyond The Basics|Beyond The Batch Clipboard Basics]]\
-Next: [[Special Menu Icon Actions|Special Batch Clipboard Menu Icon Actions]]
+Previous: [[The Batch Clipboard Menu]]\
+Next: [[Special Menu Icon Actions|Special Menu Icon Actions 2]]

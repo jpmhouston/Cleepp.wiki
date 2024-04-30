@@ -1,4 +1,4 @@
-Having entered Mac Batch Clipboard’s *batch mode* and copied some clipboard
+Having entered Batch Clipboard’s *batch mode* and copied some clipboard
 items, each collected item will then be shown in the menu:
 
 [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/Replay%20items%20menu.png|alt=Replay Items Menu]]
@@ -14,7 +14,7 @@ of the history.)
 These menu items as also available when relevant:
 
 - **Cancel Collecting / Replaying** will cancel *batch mode* and return the clipboard
-to its normal behavior, as mentioned in [[Batch Clipboard Menu Items]].
+to its normal behavior, as mentioned in [[Menu Items|Menu Items 2]].
 
 - **Delete History Item** is available for use via its keyboard shortcut
 COMMAND (⌘) + DELETE (⌫) when mousing over one of the clipboard items,
@@ -22,5 +22,5 @@ or having used arrow-keys to highlight it.
 
 —
 
-Previous: [[Batch Clipboard Menu Items]]\
-Next: [[Expanded Batch Clipboard Menu]]
+Previous: [[Menu Items|Menu Items 2]]\
+Next: [[Expanded Menu|Expanded Menu 2]]

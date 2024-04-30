@@ -1,4 +1,4 @@
-By default Cleepp will ignore certain copy types that are considered
+By default Batch Clipboard will ignore certain copy types that are considered
 to be confidential or temporary. The default list always include the
 following types:
 
@@ -18,7 +18,7 @@ be removed or overwritten:
 You can add additional custom types from a command shell in Terminal:
 
 ```sh
-defaults write lol.bananameter.cleepp ignoredPasteboardTypes -array-add "com.someapp.customtype"
+defaults write lol.bananameter.batchclip ignoredPasteboardTypes -array-add "com.someapp.customtype"
 ```
 
 If you need to find what custom types are used by an application,
@@ -32,16 +32,16 @@ Maccy uses this same system and there's an example
 [here](https://github.com/p0deje/Maccy/issues/125)
 of using this approach to ignore Adobe InDesign. *However note that where
 "org.p0deje.Maccy" is mentioned in that forum thread, substitute
-"lol.bananameter.cleepp"*.
+"lol.bananameter.batchclip"*.
 
 If you accidentally removed default types, you can restore the
 original configuration:
 
 ```sh
-defaults write lol.bananameter.cleepp ignoredPasteboardTypes -array "de.petermaurer.TransientPasteboardType" "com.typeit4me.clipping" "Pasteboard generator type" "com.agilebits.onepassword" "net.antelle.keeweb"
+defaults write lol.bananameter.batchclip ignoredPasteboardTypes -array "de.petermaurer.TransientPasteboardType" "com.typeit4me.clipping" "Pasteboard generator type" "com.agilebits.onepassword" "net.antelle.keeweb"
 ```
 
 ---
 
-Previous: [[Turn Off Clipboard Monitoring]]
-Next: [[Advanced Settings Panel]]
+Previous: [[Turn Off Clipboard Monitoring|Turn Off Clipboard Monitoring 2]]
+Next: [[Advanced Settings Panel|Advanced Settings Panel 2]]

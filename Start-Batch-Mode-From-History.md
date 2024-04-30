@@ -1,8 +1,8 @@
 > Reminder: this feature is only available after purchasing the
-bonus features in the Mac App Store version of Cleepp.
+bonus features in the Mac App Store version of Batch Clipboard.
 
 In addition to collecting a set of clipboard items by copying them
-normally, you can replay from items previously copied and in the
+normally, you can begin *batch mode* with items previously copied and in the
 expanded menu, see [[Expanded Menu]]. Here's how:
 
 1. Click the Cleepp menu icon with <kbd>OPTION (⌥)</kbd> pressed.
@@ -15,21 +15,21 @@ beside it, the number of history items above the one chosen. Opening
 the menu again will show that the item chosen is badged with
 "replay from here".*
 
-3. Paste with the Cleepp shortcut normally.\
+3. Paste with the Batch Clipboard shortcut.\
 \
-As normal, each paste with Cleepp's shortcut will advance to
+As normal, each paste with Batch Clipboard's shortcut will advance to
 the item above and when the topmost item has been pasted
 copying and pasting will return to normal behavior.\
 \
 *Note: when using this feature, it's likely there are more
 more items in the history above the last you intend to paste.
-As mentioned in [[Beyond the Basics]], you can cancel replaying mode
+As mentioned in [[Beyond the Basics|Beyond the Basics 2]], you can cancel replaying mode
 after pasting the last item you want to paste by either clicking the
-Cleepp menu bar icon with <kbd>CONTROL (^)</kbd> pressed, or
+Batch Clipboard menu bar icon with <kbd>CONTROL (^)</kbd> pressed, or
 using the **Cancel Collecting / Replaying**, see
-[[Special Menu Icon Actions]] and [[Menu Items]]*
+[[Special Menu Icon Actions|Special Menu Icon Actions 2]] and [[Menu Items|Menu Items 2]]*
 
 ---
 
-Previous: [[Bonus Feature Menu Items]]\
-Next: [[More Expanded Menu Features]]
+Previous: [[Bonus Feature Menu Items|Bonus Feature Menu Items 2]]\
+Next: [[More Expanded Menu Features|More Expanded Menu Features 2]]

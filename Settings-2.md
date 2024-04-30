@@ -2,5 +2,5 @@ Coming soon.
 
 ---
 
-Previous: [[Expanded Batch Clipboard Menu]]\
-Next: [[Bonus Features for the App Store Version of Mac Batch Clipboard]]
+Previous: [[Expanded Menu|Expanded Menu 2]]\
+Next: [[Bonus Features for the Mac App Store Version|Bonus Features for the Mac App Store Version 2]]

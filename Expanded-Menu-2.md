@@ -35,13 +35,13 @@ The shortcut for this menu item,
 is not global and will only work when the Batch Clipboard menu is open.\
 \
     *If you're wanting to delete a record of sensitive data you may have copied,
-consider instead temporarily pausing Cleepp's monitoring of the clipboard
-beforehand, see [[Special Batch Clipboard Menu Icon Actions]] and [[Ignore Custom Copy Types]].*
+consider instead temporarily pausing the app’s monitoring of the clipboard
+beforehand, see [[Special Menu Icon Actions|Special Menu Icon Actions 2]] and [[Ignore Custom Copy Types|Ignore Custom Copy Types 2]].*
 
 The number of history items displayed in the menu can be changed in the settings
-window, see [[Batch Clipboard Settings]].
+window, see [[Settings|Settings 2]].
 
 ---
 
-Previous: [[Collected Batch Clipboard Menu Items]]\
-Next: [[Batch Clipboard Settings]]
+Previous: [[Batch Mode Menu Items]]\
+Next: [[Settings|Settings 2]]

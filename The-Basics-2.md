@@ -1,6 +1,7 @@
-Mac Batch Clipboard is a menu that lives in on the right side of the menubar, its icon is a little clipboard:&ensp;
+Batch Clipboard is a menu that lives in on the right side of the menubar, its icon is a little clipboard
+with an asterisk on it:&ensp;
 [[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/clipboard.png|alt=icon]]\
-More about menubar icon here: [[Menu Icon States|Batch Clipboard Menu Icon States]] 
+More about menubar icon here: [[Menu Icon States|Menu Icon States 2]] 
 
 The app’s core feature is to let you copy multiple items from one document,
 then switch to another document and paste those items in the order you copied them.
@@ -36,11 +37,11 @@ The only other important detail is that the app needs permission to control your
 to monitor the clipboard and instruct the frontmost application to copy or paste.
 When running the application for the first time an Intro window will guide you through this process.
 This Intro will open whenever permission isn’t setup when the app launches, and
-can also be re-opened anytime from the about box, see [[Menu Items|Batch Clipboard Menu Items]].
+can also be re-opened anytime from the about box, see [[Menu Items|Menu Items 2]].
 
 That’s all you really need to know. Feel free to install it and dive right in rather than reading any further!
 
 —
 
-Previous: [[About Mac Batch Clipboard]]\
-Next: [[Beyond The Basics|Beyond The Batch Clipboard Basics]]
+Previous: [[About Batch Clipboard]]\
+Next: [[Beyond The Basics|Beyond The Basics 2]]

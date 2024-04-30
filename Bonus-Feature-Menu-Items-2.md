@@ -1,12 +1,12 @@
 > Reminder: these features are only available after purchasing the
-bonus features in the Mac App Store version of Cleepp.
+bonus features in the Mac App Store version of Batch Clipboard.
 
-The basic Cleepp menu gets these additional features:
+The basic Batch Clipboard menu gets these additional features:
 
 - **Paste All** will automatically paste each item to be replayed
 all at once.\
 \
-This item is available when in "collecting/replaying mode" instead
+This item is available when in *batch mode* instead
 of pasting one item at a time until reaching the most recently
 copied item, using **Paste All** will paste them all one after
 the other for you.\
@@ -32,10 +32,10 @@ and also it's time consuming to select again the content you had
 previously copied, **Undo Last Copy** can easily revert to the
 previous clipboard item as if your accidental Copy never happened.
 It also removes the accidentally copied item from the menu
-when in "collecting/replying mode", or from the history, see
-[[Expanded Menu]].
+when in *batch mode*, or from the history, see
+[[Expanded Menu|Expanded Menu 2]].
 
 ---
 
-Previous: [[Bonus Features for the Mac App Store Version]]\
-Next: [[Start Replay From History]]
+Previous: [[Bonus Features for the Mac App Store Version|Bonus Features for the Mac App Store Version 2]]\
+Next: [[Start Batch Mode From History]]

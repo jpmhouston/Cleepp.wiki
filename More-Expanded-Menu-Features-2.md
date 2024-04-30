@@ -1,14 +1,14 @@
-> Reminder: these features are only available after purchasing the bonus features in the Mac App Store version of Cleepp.
+> Reminder: these features are only available after purchasing the bonus features in the Mac App Store version of Batch Clipboard.
 
 ### Full History in the Expanded Menu
 
-Open the expanded Cleepp menu with <kbd>SHIFT (⇧)</kbd> pressed as well,
+Open the expanded Batch Clipboard menu with <kbd>SHIFT (⇧)</kbd> pressed as well,
 (ie. with <kbd>SHIFT (⇧)</kbd> + <kbd>OPTION (⌥)</kbd> pressed) to
 include *all* stored history items in the menu, not just the size set
 in the Appearance Settings panel.
 
 *There is a separate limit on the size of the overall history which
-can be changed in the Storage Settings panel, see [[Settings]].*
+can be changed in the Storage Settings panel, see [[Settings|Settings 2 ]].*
 
 This menu may be longer than will fit on your screen and require
 scrolling down to see all of them. This is where the following feature
@@ -21,10 +21,10 @@ Use it to textually filter the history items below, making it easier
 to find a specific item within the menu, or not shown in the menu but
 still within the saved history. You can then select an item to again
 put that in the clipboard for copying, or select with
-<kbd>OPTION (⌥)</kbd> pressed to start replaying all the items from
-that one forward, see [[Expanded Menu]] and [[Start Replay From History]].
+<kbd>OPTION (⌥)</kbd> pressed to start *batch mode* to reply all the items from
+that one up, see [[Expanded Menu|Expanded Menu 2]] and [[Start Batch Mode From History]].
 
 ---
 
-Previous: [[Start Replay From History]]\
-Next: [[Advanced]]
+Previous: [[Start Batch Mode From History]]\
+Next: [[Advanced|Advanced 2]]
