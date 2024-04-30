@@ -1,4 +1,3 @@
-## Batch Clipboard
 
 Batch Clipboard is a menu bar utility for macOS that adds the ability to copy multiple items and then paste them in order elsewhere.
 
