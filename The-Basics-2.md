@@ -41,7 +41,7 @@ can also be re-opened anytime from the about box, see [[Menu Items|Menu Items 2]
 
 That’s all you really need to know. Feel free to install it and dive right in rather than reading any further!
 
-—
+—--
 
-Previous: [[About Batch Clipboard]]\
+Previous: [[About Batch Clipboard|About Batch Clipboard for macOS]]\
 Next: [[Beyond The Basics|Beyond The Basics 2]]

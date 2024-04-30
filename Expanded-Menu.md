@@ -43,5 +43,5 @@ window, see [[Settings]].
 
 ---
 
-Previous: [[Collected Clipboard Items]]\
+Previous: [[Collected Clipboard Menu Items]]\
 Next: [[Settings]]

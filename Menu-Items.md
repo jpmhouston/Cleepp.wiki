@@ -36,4 +36,4 @@ is not global and will only work when the Cleepp menu is open.
 ---
 
 Previous: [[Special Menu Icon Actions]]\
-Next: [[Collected Clipboard Items]]
+Next: [[Collected Clipboard Menu Items]]

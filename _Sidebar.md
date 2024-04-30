@@ -7,7 +7,7 @@
   <li>[[Menu Icon States]]</li>
   <li>[[Special Menu Icon Actions]]</li>
   <li>[[Menu Items]]</li>
-  <li>[[Collected Clipboard Items]]</li>
+  <li>[[Collected Clipboard Menu Items]]</li>
   <li>[[Expanded Menu]]</li>
   </ul></li>
 <li>[[Settings]]</li>
@@ -21,6 +21,6 @@
   <ul>
   <li>[[Turn Off Clipboard Monitoring]]</li>
   <li>[[Ignore Custom Copy Types]]</li>
-  <li>[[The Advanced Settings Panel]]</li>
+  <li>[[Advanced Settings Panel]]</li>
   </ul></li>
 </ul>

@@ -6,7 +6,7 @@ Clicking with these modifiers pressed will have the effects described below
 \
     If currently collecting or replaying menu items then this will instead cancel
 *batch mode* and return the clipboard to its normal behaviour.
-See also **Start Collecting** in [[Menu Items|[Menu Items 2]].
+See also **Start Collecting** in [[Menu Items|Menu Items 2]].
 
 - With <kbd>CONTROL (^)</kbd> + <kbd>OPTION (⌥)</kbd> pressed:
 have Batch Clipboard ignore the next item copied to the clipboard.\
@@ -35,7 +35,7 @@ In short:
 - <kbd>OPTION (⌥)</kbd> pressed: show the expanded menu 
 - <kbd>CONTROL (^)</kbd> + <kbd>OPTION (⌥)</kbd> pressed: privacy
 
-—
+—--
 
 Previous: [[Menu Icon States|Menu Icon States 2]]\
 Next: [[Menu Items|Menu Items 2]]

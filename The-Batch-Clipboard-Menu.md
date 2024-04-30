@@ -7,7 +7,7 @@ or if certain modifier keys are held down then will quickly perform some actions
 [[Batch Mode Menu Items]]\
 [[Expanded Menu|Expanded Menu 2]]
 
--
+——
 
 Previous: [[Beyond The Basics|Beyond The Basics 2]]\
-Next: [[Menu Icon States|Menu Icon States 2]]\
+Next: [[Menu Icon States|Menu Icon States 2]]
