@@ -17,7 +17,7 @@ record of it be saved. See also [[Turn Off Clipboard Monitoring|Turn Off Clipboa
 - With <kbd>SHIFT (⇧)</kbd> + <kbd>CONTROL (^)</kbd> + <kbd>OPTION (⌥)</kbd> pressed:
 have Batch Clipboard begin ignoring all items copied to the clipboard.\
 \
-    Click with (all) those modifiers to held down to resume monitoring the clipboard,
+    Click with (all) those modifiers held down again to resume monitoring the clipboard,
 or enter *batch mode* (by clicking the menubar with <kbd>CONTROL (^)</kbd> held,
 or using the menu item, or the Batch Clipboard copy keyboard shortcut).
 The menu bar icon will appear disabled for the duration while the clipboard is being
