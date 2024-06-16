@@ -15,7 +15,7 @@ toggling between the special clipboard mode and normal.
 - **Copy & Collect** will enter "collecting/replaying mode" if it isn't already,
 and tell the frontmost application to perform a copy. The default shortcut
 <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>C</kbd>
-can be changed in the settings, see [[Settings]].
+can be changed in the settings, see [[Settings 0]].
 
 - **Paste & Advance** will tell the frontmost application to perform a paste
 then advance the clipboard to the next item collected. If no more items are
@@ -24,7 +24,7 @@ to its normal behavior. The default shortcut
 <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>V</kbd>
 can be changed in the settings.
 
-- **Settings...** will open a settings window, see [[Settings]].
+- **Settings...** will open a settings window, see [[Settings 0]].
 The shortcut for this menu item, <kbd>COMMAND (⌘)</kbd> + <kbd>,</kbd>
 is not global and will only work when the Cleepp menu is open.
 
@@ -35,5 +35,5 @@ is not global and will only work when the Cleepp menu is open.
 
 ---
 
-Previous: [[Special Menu Icon Actions]]\
-Next: [[Collected Clipboard Menu Items]]
+Previous: [[Special Menu Icon Actions 0]]\
+Next: [[Collected Clipboard Menu Items 0]]
