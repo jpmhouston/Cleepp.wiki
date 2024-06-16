@@ -33,9 +33,9 @@ previously copied, **Undo Last Copy** can easily revert to the
 previous clipboard item as if your accidental Copy never happened.
 It also removes the accidentally copied item from the menu
 when in *batch mode*, or from the history, see
-[[Expanded Menu|Expanded Menu 2]].
+[[Expanded Menu]].
 
 ---
 
-Previous: [[Bonus Features for the Mac App Store Version|Bonus Features for the Mac App Store Version 2]]\
+Previous: [[Bonus Features for the Mac App Store Version]]\
 Next: [[Start Batch Mode From History]]
