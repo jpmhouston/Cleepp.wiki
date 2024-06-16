@@ -6,13 +6,13 @@ Clicking with these modifiers pressed will have the effects described below
 \
     If currently collecting or replaying menu items then this will instead cancel
 *batch mode* and return the clipboard to its normal behaviour.
-See also **Start Collecting** in [[Menu Items|Menu Items 2]].
+See also **Start Collecting** in [[Menu Items]].
 
 - With <kbd>CONTROL (^)</kbd> + <kbd>OPTION (⌥)</kbd> pressed:
 have Batch Clipboard ignore the next item copied to the clipboard.\
 \
     You may want to do this if you’re dealing with sensitive data and prefer no
-record of it be saved. See also [[Turn Off Clipboard Monitoring|Turn Off Clipboard Monitoring 2]].
+record of it be saved. See also [[Turn Off Clipboard Monitoring]].
 
 - With <kbd>SHIFT (⇧)</kbd> + <kbd>CONTROL (^)</kbd> + <kbd>OPTION (⌥)</kbd> pressed:
 have Batch Clipboard begin ignoring all items copied to the clipboard.\
@@ -27,7 +27,7 @@ Also, clicking the clicking the menu bar icon with <kbd>OPTION (⌥)</kbd> press
 will opens the expanded Batch Clipboard menu, which also includes recent history of
 everything on the clipboard. This gives you some features for replaying past items
 from the recent clipboard history.
-See [[Expanded Menu|Expanded Menu 2]] and [[Start Batch Mode From History]].
+See [[Expanded Menu]] and [[Start Batch Mode From History]].
 
 In short:
 
@@ -37,5 +37,5 @@ In short:
 
 —--
 
-Previous: [[Menu Icon States|Menu Icon States 2]]\
-Next: [[Menu Items|Menu Items 2]]
+Previous: [[Menu Icon States]]\
+Next: [[Menu Items]]
