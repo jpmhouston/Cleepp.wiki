@@ -43,5 +43,5 @@ defaults write lol.bananameter.batchclip ignoredPasteboardTypes -array "de.peter
 
 ---
 
-Previous: [[Turn Off Clipboard Monitoring|Turn Off Clipboard Monitoring 2]]\
-Next: [[Advanced Settings Panel|Advanced Settings Panel 2]]
+Previous: [[Turn Off Clipboard Monitoring]]\
+Next: [[Advanced Settings Panel]]
