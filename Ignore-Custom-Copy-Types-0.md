@@ -43,5 +43,5 @@ defaults write lol.bananameter.cleepp ignoredPasteboardTypes -array "de.petermau
 
 ---
 
-Previous: [[Turn Off Clipboard Monitoring]]
-Next: [[Advanced Settings Panel]]
+Previous: [[Turn Off Clipboard Monitoring 0]]
+Next: [[Advanced Settings Panel 0]]
