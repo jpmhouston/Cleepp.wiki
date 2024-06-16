@@ -14,7 +14,7 @@ of the history.)
 These menu items as also available when relevant:
 
 - **Cancel Collecting / Replaying** will cancel *batch mode* and return the clipboard
-to its normal behavior, as mentioned in [[Menu Items|Menu Items 2]].
+to its normal behavior, as mentioned in [[Menu Items]].
 
 - **Delete History Item** is available for use via its keyboard shortcut
 COMMAND (⌘) + DELETE (⌫) when mousing over one of the clipboard items,
@@ -22,5 +22,5 @@ or having used arrow-keys to highlight it.
 
 —
 
-Previous: [[Menu Items|Menu Items 2]]\
-Next: [[Expanded Menu|Expanded Menu 2]]
+Previous: [[Menu Items]]\
+Next: [[Expanded Menu]]
