@@ -33,9 +33,9 @@ previously copied, **Undo Last Copy** can easily revert to the
 previous clipboard item as if your accidental Copy never happened.
 It also removes the accidentally copied item from the menu
 when in "collecting/replying mode", or from the history, see
-[[Expanded Menu]].
+[[Expanded Menu 0]].
 
 ---
 
-Previous: [[Bonus Features for the Mac App Store Version]]\
-Next: [[Start Replay From History]]
+Previous: [[Bonus Features for the Mac App Store Version 0]]\
+Next: [[Start Replay From History 0]]
