@@ -23,13 +23,13 @@ copying and pasting will return to normal behavior.\
 \
 *Note: when using this feature, it's likely there are more
 more items in the history above the last you intend to paste.
-As mentioned in [[Beyond the Basics|Beyond the Basics 2]], you can cancel replaying mode
+As mentioned in [[Beyond the Basics]], you can cancel replaying mode
 after pasting the last item you want to paste by either clicking the
 Batch Clipboard menu bar icon with <kbd>CONTROL (^)</kbd> pressed, or
 using the **Cancel Collecting / Replaying**, see
-[[Special Menu Icon Actions|Special Menu Icon Actions 2]] and [[Menu Items|Menu Items 2]]*
+[[Special Menu Icon Actions]] and [[Menu Items]]*
 
 ---
 
-Previous: [[Bonus Feature Menu Items|Bonus Feature Menu Items 2]]\
-Next: [[More Expanded Menu Features|More Expanded Menu Features 2]]
+Previous: [[Bonus Feature Menu Items]]\
+Next: [[More Expanded Menu Features]]
