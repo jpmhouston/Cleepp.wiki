@@ -2,7 +2,7 @@
 <li>[[About Batch Clipboard|About Batch Clipboard for macOS]]</li>
 <li>[[The Basics]]</li>
 <li>[[Beyond the Basics]]</li>
-<li>[[The Cleepp Menu]]
+<li>[[The Batch Clipboard Menu]]
   <ul>
   <li>[[Menu Icon States]]</li>
   <li>[[Special Menu Icon Actions]]</li>
@@ -14,7 +14,7 @@
 <li>[[Bonus Features for the Mac App Store Version]]
   <ul>
   <li>[[Bonus Feature Menu Items]]</li>
-  <li>[[Start Replay From History]]</li>
+  <li>[[Start Batch Mode From History]]</li>
   <li>[[More Expanded Menu Features]]</li>
   </ul></li>
 <li>[[Advanced]]
