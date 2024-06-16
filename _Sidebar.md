@@ -1,5 +1,5 @@
 <ul>
-<li>[[About Cleepp for macOS]]</li>
+<li>[[About Batch Clipboard|About Batch Clipboard for macOS]]</li>
 <li>[[The Basics]]</li>
 <li>[[Beyond the Basics]]</li>
 <li>[[The Cleepp Menu]]
@@ -7,7 +7,7 @@
   <li>[[Menu Icon States]]</li>
   <li>[[Special Menu Icon Actions]]</li>
   <li>[[Menu Items]]</li>
-  <li>[[Collected Clipboard Menu Items]]</li>
+  <li>[[Batch Mode Menu Items]]</li>
   <li>[[Expanded Menu]]</li>
   </ul></li>
 <li>[[Settings]]</li>
