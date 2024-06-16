@@ -22,9 +22,9 @@ to find a specific item within the menu, or not shown in the menu but
 still within the saved history. You can then select an item to again
 put that in the clipboard for copying, or select with
 <kbd>OPTION (⌥)</kbd> pressed to start *batch mode* to reply all the items from
-that one up, see [[Expanded Menu|Expanded Menu 2]] and [[Start Batch Mode From History]].
+that one up, see [[Expanded Menu]] and [[Start Batch Mode From History]].
 
 ---
 
 Previous: [[Start Batch Mode From History]]\
-Next: [[Advanced|Advanced 2]]
+Next: [[Advanced]]
