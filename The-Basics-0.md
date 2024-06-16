@@ -39,4 +39,4 @@ That's all you really need to know. Feel free to install it and dive right in ra
 ---
 
 Previous: [[About Cleepp for macOS]]\
-Next: [[Beyond The Basics]]
+Next: [[Beyond The Basics 0]]
