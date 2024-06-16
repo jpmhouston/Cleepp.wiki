@@ -3,7 +3,7 @@ bonus features in the Mac App Store version of Cleepp.
 
 In addition to collecting a set of clipboard items by copying them
 normally, you can replay from items previously copied and in the
-expanded menu, see [[Expanded Menu]]. Here's how:
+expanded menu, see [[Expanded Menu 0]]. Here's how:
 
 1. Click the Cleepp menu icon with <kbd>OPTION (⌥)</kbd> pressed.
 
@@ -23,13 +23,13 @@ copying and pasting will return to normal behavior.\
 \
 *Note: when using this feature, it's likely there are more
 more items in the history above the last you intend to paste.
-As mentioned in [[Beyond the Basics]], you can cancel replaying mode
+As mentioned in [[Beyond the Basics 0]], you can cancel replaying mode
 after pasting the last item you want to paste by either clicking the
 Cleepp menu bar icon with <kbd>CONTROL (^)</kbd> pressed, or
 using the **Cancel Collecting / Replaying**, see
-[[Special Menu Icon Actions]] and [[Menu Items]]*
+[[Special Menu Icon Actions 0]] and [[Menu Items 0]]*
 
 ---
 
-Previous: [[Bonus Feature Menu Items]]\
-Next: [[More Expanded Menu Features]]
+Previous: [[Bonus Feature Menu Items 0]]\
+Next: [[More Expanded Menu Features 0]]
