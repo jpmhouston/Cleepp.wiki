@@ -36,12 +36,12 @@ is not global and will only work when the Batch Clipboard menu is open.\
 \
     *If you're wanting to delete a record of sensitive data you may have copied,
 consider instead temporarily pausing the app’s monitoring of the clipboard
-beforehand, see [[Special Menu Icon Actions|Special Menu Icon Actions 2]] and [[Ignore Custom Copy Types|Ignore Custom Copy Types 2]].*
+beforehand, see [[Special Menu Icon Actions]] and [[Ignore Custom Copy Types]].*
 
 The number of history items displayed in the menu can be changed in the settings
-window, see [[Settings|Settings 2]].
+window, see [[Settings]].
 
 ---
 
 Previous: [[Batch Mode Menu Items]]\
-Next: [[Settings|Settings 2]]
+Next: [[Settings]]
