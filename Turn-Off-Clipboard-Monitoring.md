@@ -34,5 +34,5 @@ to normal.
 
 ---
 
-Previous: [[Advanced|Advanced 2]]\
-Next: [[Ignore Custom Copy Types|Ignore Custom Copy Types 2]]
+Previous: [[Advanced]]\
+Next: [[Ignore Custom Copy Types]]
