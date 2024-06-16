@@ -17,7 +17,7 @@ items you copied. Cancelling is done with one of the menu items
 
 > *However, if you've found you've copied the wrong thing, you perhaps *don't*
 need to cancel and start over. It *is* possible to delete an item from the set
-that you've copied, see [[Special Menu Icon Actions]].*
+that you've copied, see [[Special Menu Icon Actions 0]].*
 
 Also, while in "collecting/replaying mode", after pasting some of what you've
 collected it *is* possible to go back and copy more. Those items copied will
@@ -54,9 +54,9 @@ To then advance manually, hold <kbd>OPTION (⌥)</kbd> down with the Cleepp menu
 showing and the **Cancel Collecting / Replaying** menu item changes into
 **Advance Replay to Next Item**.
 
-See also [[Special Menu Icon Actions]] and [[Menu Items]].
+See also [[Special Menu Icon Actions 0]] and [[Menu Items 0]].
 
 ---
 
-Previous: [[The Basics]]\
-Next: [[Menu Icon States]]
+Previous: [[The Basics 0]]\
+Next: [[Menu Icon States 0]]
