@@ -8,7 +8,7 @@ include *all* stored history items in the menu, not just the size set
 in the Appearance Settings panel.
 
 *There is a separate limit on the size of the overall history which
-can be changed in the Storage Settings panel, see [[Settings|Settings 2 ]].*
+can be changed in the Storage Settings panel, see [[Settings]].*
 
 This menu may be longer than will fit on your screen and require
 scrolling down to see all of them. This is where the following feature
