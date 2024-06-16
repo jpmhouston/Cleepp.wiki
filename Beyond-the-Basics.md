@@ -16,7 +16,7 @@ items you copied. Cancelling is done with one of the menu items
 
 > *However, if you've found you've copied the wrong thing, you perhaps *don't*
 need to cancel and start over. It *is* possible to delete an item from the set
-that you've copied, see [[Special Menu Icon Actions|Special Menu Icon Actions 2]].*
+that you've copied, see [[Special Menu Icon Actions]].*
 
 Also, while in *batch mode*, after pasting some of what you've
 collected you're free to go back and copy more. Those items copied will
@@ -54,9 +54,9 @@ down when the Batch Clipboard menu is open and the
 **Cancel Collecting / Replaying** menu item changes into
 **Advance Replay to Next Item**.
 
-See also [[Special Menu Icon Actions|Special Menu Icon Actions 2]] and [[Menu Items|Menu Items 2]].
+See also [[Special Menu Icon Actions]] and [[Menu Items]].
 
 ---
 
-Previous: [[The Basics|The Basics 2]]\
+Previous: [[The Basics]]\
 Next: [[The Batch Clipboard Menu]]
