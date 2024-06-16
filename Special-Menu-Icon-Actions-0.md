@@ -6,13 +6,13 @@ Clicking with these modifiers pressed will have the effects described below
 \
     If currently collecting or replaying menu items then this will instead cancel
 "collecting/replaying mode" and return the clipboard to its normal behaviour.
-See also **Start Collecting** in [[Menu Items]].
+See also **Start Collecting** in [[Menu Items 0]].
 
 - With <kbd>CONTROL (^)</kbd> + <kbd>OPTION (⌥)</kbd> pressed:
 have Cleepp ignore the next item copied to the clipboard.\
 \
     You may want to do this if you're dealing with sensitive data and prefer no
-record of it be saved. See also [[Turn Off Clipboard Monitoring]].
+record of it be saved. See also [[Turn Off Clipboard Monitoring 0]].
 
 - With <kbd>SHIFT (⇧)</kbd> + <kbd>CONTROL (^)</kbd> + <kbd>OPTION (⌥)</kbd> pressed:
 have Cleepp begin ignoring all items copied to the clipboard.\
@@ -27,9 +27,9 @@ Also, clicking the clicking the menu bar icon with <kbd>OPTION (⌥)</kbd> press
 will opens the expanded Cleepp menu, which also includes recent history of
 everything on the clipboard. This gives you some features for replaying past items
 from the recent clipboard history.
-See [[Expanded Menu]] and [[Start Replay From History]].
+See [[Expanded Menu 0]] and [[Start Replay From History 0]].
 
 ---
 
-Previous: [[Menu Icon States]]\
-Next: [[Menu Items]]
+Previous: [[Menu Icon States 0]]\
+Next: [[Menu Items 0]]
