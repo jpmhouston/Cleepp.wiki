@@ -16,4 +16,4 @@ I humbly ask for your consideration of support, to myself by way of the in-app p
 
 ---
 
-Next: [[The Basics]]
+Next: [[The Basics 0]]
