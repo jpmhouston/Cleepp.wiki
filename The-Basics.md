@@ -37,7 +37,7 @@ The only other important detail is that the app needs permission to control your
 to monitor the clipboard and instruct the frontmost application to copy or paste.
 When running the application for the first time an Intro window will guide you through this process.
 This Intro will open whenever permission isn’t setup when the app launches, and
-can also be re-opened anytime from the about box, see [[Menu Items]].
+can also be re-opened anytime from the about box.
 
 That’s all you really need to know. Feel free to install it and dive right in rather than reading any further!
 
