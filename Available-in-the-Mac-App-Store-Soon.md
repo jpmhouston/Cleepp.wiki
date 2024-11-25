@@ -1,6 +1,6 @@
 Sorry, Batch Clipboard is not yet available for download in the Mac App Store.
 To request an email when it becomes available, send an email to
-[batchclip@bananameter.lol](mailto:batchclip@bananameter.lol?subject=Notify%20me%20when%20Batch%20Clipboard%20lands%20on%20the%20App%20Store).
+[batchclip@bananameter.lol](mailto:batchclipboard@bananameter.lol?subject=Notify%20me%20when%20Batch%20Clipboard%20lands%20on%20the%20App%20Store).
 
 When it is, it will be a free download with all the same features as the
 free direct-download version [on GitHub](https://github.com/jpmhouston/Cleepp).
