@@ -1,4 +1,4 @@
-Privacy Policy for Batch Clipboard last updated on 10-Dec-2024 
+Privacy Policy for Batch Clipboard last updated on 10-Dec-2024 \
 Effective date 23-Nov-2024 
  
 This Privacy Policy describes the policies of Bananameter Labs (the “Company”) of 8505 Howard Crescent, BC, Canada V2P5R5, email: batchclipboard@bananameter.lol, phone: +1 (778) 829-2259 on the collection, use, disclosure of your information that we collect when you use our desktop application Batch Clipboard (the “Program”). By accessing or using the Program, you are consenting to the collection and use of your information in accordance with this Privacy Policy. If you do not consent to the same, please do not access or use the Program. 
