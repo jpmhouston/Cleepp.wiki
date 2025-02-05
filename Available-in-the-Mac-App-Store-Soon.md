@@ -1,7 +1,7 @@
 Sorry, Batch Clipboard is not yet available for download in the Mac App Store,
 but a beta is available from TestFlight at https://testflight.apple.com/join/epg3cusH
 
-To request an email when the finished 1.0 becomes available, send an email to
+To request an email when the finished app is released, send an email to
 [batchclipboard@bananameter.lol](mailto:batchclipboard@bananameter.lol?subject=Notify%20me%20when%20Batch%20Clipboard%20lands%20on%20the%20App%20Store).
 
 When it is, it will be a free download with all the same features as the
