@@ -1,4 +1,4 @@
-Batch Clipboard is a free, simple menu bar utility for macOS that that adds the ability to copy and paste many items together. Here’s the marketing blurb / poem[^1]
+Batch Clipboard is a free, simple menu bar utility for macOS that that adds the ability to copy and paste many items together. Here’s the marketing blurb / poem[^1]…
 
 ```
 Clipboard managers too
@@ -9,6 +9,8 @@ many items without switching
 back & forth, over & over.
 NOT packed with features!
 ```
+
+[^1]: $10 dollars on Fiverr well spent, don’t you think?
 
 Use the app's global shortcut Control-Command-C to copy multiple items and then Control-Command-V to paste them in the same order. The app also caches a history of recent clipboard items and gives you a way to repeat a paste of an old item, but the feature never gets in your way if you don't need it. It is a fast native application, local only and never shares data with any online servers.
 
@@ -23,8 +25,6 @@ Batch Clipboard works on macOS Mojave 10.14 or higher. It is a fast native appli
 - [All direct download releases on GitHub](https://github.com/jpmhouston/Cleepp/releases)
 
 I humbly ask for your consideration of support, to myself by way of the in-app purchase of the App Store version, or with a [tip at buymeacoffee.com](https://www.buymeacoffee.com/bananameterlabs). *Also please consider supporting the original authors of [Maccy](https://maccy.app/) with a donation to them at their buymeacoffee [page](https://www.buymeacoffee.com/p0deje).*
-
-[^1]: $10 dollars on Fiverr well spent, don’t you think?
 
 ---
 
