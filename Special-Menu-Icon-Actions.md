@@ -2,7 +2,7 @@ There are some actions that can be be triggered just by clicking the menu bar ic
 Clicking with these modifiers pressed will have the effects described below
 (the menu won’t open):
 
-- With <kbd>CONTROL (^)</kbd> pressed: start *batch mode*.\
+- With <kbd>CONTROL (^)</kbd> pressed, or right-click: start *batch mode*.\
 \
     If currently collecting or replaying menu items then this will instead cancel
 *batch mode* and return the clipboard to its normal behaviour.
