@@ -13,7 +13,7 @@ of the history.)
 
 These menu items as also available when relevant:
 
-- **Cancel Collecting / Replaying** will cancel *batch mode* and return the clipboard
+- **Cancel Batch** will cancel *batch mode* and return the clipboard
 to its normal behavior, as mentioned in [[Menu Items]].
 
 - **Delete History Item** is available for use via its keyboard shortcut
