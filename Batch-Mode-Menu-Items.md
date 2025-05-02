@@ -13,12 +13,37 @@ of the history.)
 
 These menu items as also available when relevant:
 
+- **Start Replaying Items** which will put the first item of the batch on
+the clipboard. This is not commonly used because **Paste from Batch & Advance**
+does this automatically before pasting the first item, however you should use it
+if you want to paste this first item using your frontmost app's menu commands
+(such as **Paste & Match Style**)
+
 - **Cancel Batch** will cancel *batch mode* and return the clipboard
 to its normal behavior, as mentioned in [[Menu Items]].
 
+- **Copy to Batch** can be used to collect more clipboard items into the batch,
+as mentioned in [[Menu Items]], however once in *batch mode* any normal
+**Copy** or **Cut** command in the frontmost app will do the same as well.
+Even if you've started to paste from the batch you can still collect more.\
+\
+The default shortcut <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>C</kbd>
+can be changed in the settings, see [[Settings]].
+
+- **Paste from Batch & Advance** will instruct the frontmost app to paste the next
+item from the batch and leave the subsequent item ready on the clipboard.\
+\
+The default shortcut <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>V</kbd>
+can be changed in the settings, see [[Settings]].
+
+- **Advance to Next Batch Item** is also not commonly used because
+**Paste from Batch & Advance** does this automatically, however you can use this
+if you've changed your mind and need to skip pasting an item, or have instead
+pasted it using the frontmost app's command (such as **Paste & Match Style**).
+
 - **Delete History Item** is available for use via its keyboard shortcut
-COMMAND (⌘) + DELETE (⌫) when mousing over one of the clipboard items,
-or having used arrow-keys to highlight it.
+<kbd>COMMAND (⌘)</kbd> + <kbd>DELETE (⌫)</kbd> when mousing over one of the
+clipboard items, or having used arrow-keys to highlight it.
 
 —
 
