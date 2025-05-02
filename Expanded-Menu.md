@@ -27,6 +27,10 @@ then press <kbd>COMMAND (⌘)</kbd> + <kbd>DELETE (⌫)</kbd>.
 
 The expanded menu also adds this menu item:
 
+- **Delete History Item** is available for use via its keyboard shortcut
+COMMAND (⌘) + DELETE (⌫) when mousing over one of the clipboard items,
+or having used arrow-keys to highlight it.
+
 - **Clear History...** use this menu item to completely empty the saved
 clipboard history. If currently in *batch mode*, then all such items
 will also be cleared and clipboard behavior will return to normal.
