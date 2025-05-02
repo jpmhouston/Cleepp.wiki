@@ -19,17 +19,10 @@ the Batch Clipboard shortcut).
 Richt-clicking the menu, or clicking the menu icon with <kbd>CONTROL (^)</kbd>
 pressed does the same thing when the clipboard is in *batch mode*, returning to normal.
 
-- **Copy & Collect** will enter *batch mode* mode” if it isn’t already,
+- **Copy to Batch** will enter *batch mode* mode” if it isn’t already,
 and tell the frontmost application to perform a copy. The default shortcut
 <kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>C</kbd>
 can be changed in the settings, see [[Settings]].
-
-- **Paste & Advance** will tell the frontmost application to perform a paste
-then advance the clipboard to the next item collected. If no more items are
-collected then the clipboard will exit  *batch mode* and return
-to its normal behavior. The default shortcut
-<kbd>CONTROL (^)</kbd> + <kbd>COMMAND (⌘)</kbd> + <kbd>V</kbd>
-can be changed in the settings.
 
 - **Settings...** will open a settings window, see [[Settings]].
 The shortcut for this menu item, <kbd>COMMAND (⌘)</kbd> + <kbd>,</kbd>
