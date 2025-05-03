@@ -12,3 +12,7 @@ about the additional features unlocked by the in-app purchase.
 To support the development of Batch Clipboard outside of the
 in-app purchase in the App Store version, [tips at buymeacoffee.com](https://www.buymeacoffee.com/bananameterlabs)
 are greatly appreciated as well.
+
+---
+
+Go to [Main Batch Clipboard Documentation](https://github.com/jpmhouston/Cleepp/wiki/About-Cleepp-for-macOS)
