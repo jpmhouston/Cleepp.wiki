@@ -8,7 +8,7 @@ The app also caches a history of recent clipboard items and gives you a way to r
 
 The app needs permission to control your computer: to monitor the clipboard and instruct the frontmost application to copy or paste. On downloading and running the application for the first time, an Intro window will open walking you through this process, as well as some pages of online help. _Feel free to install and dive right in rather than reading any further on this website!_
 
-Batch Clipboard works on macOS Mojave 10.14 or higher. It is a fast native application, is local only and never shares your clipboard history with anyone or transmits them to any online servers, is open source, and free to download on GitHub or the Mac App Store. (The App Store version has some additional features unlocked an in-app purchase)
+Batch Clipboard works on macOS Mojave 10.14 or higher. It is a fast native application, is local only and never shares your clipboard history with anyone or transmits them to any online servers, is open source, and free to download on GitHub or the Mac App Store. (The App Store version has some additional features unlocked an in-app purchase, one-time US$3.99)
 
 - [Try the latest beta of the App Store version from TestFlight](https://testflight.apple.com/join/epg3cusH)
 - [Try the latest beta of the direct download version from GitHub](https://github.com/jpmhouston/Cleepp/releases/download/v1.0.1b8/Batch.Clipboard.1.0.1b8.dmg)
