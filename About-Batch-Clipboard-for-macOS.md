@@ -1,4 +1,4 @@
-Batch Clipboard is a free, simple menu bar utility for macOS that that adds the ability to copy and paste many items together. This feature is also known as a "clipboard queue" is other, large clipboard manager apps. This app is for people who don't want a large and complex clipboard manager that has a lot of new interface elements to learn, yet still want to the clipboard queue feature at times.
+Batch Clipboard is a free, simple menu bar utility for macOS that that adds the ability to copy and paste many items together. This feature is also known as a "clipboard queue" or as "sequential paste" in other, large clipboard manager apps. This app is for people who don't want a large and complex clipboard manager that has a lot of new interface elements to learn, yet still want to the clipboard queue feature at times.
 
 Once installing Batch Clipboard you can simply use the app's global shortcut Control-Command-C to copy multiple items and then Control-Command-V to paste them in the same order.
 
