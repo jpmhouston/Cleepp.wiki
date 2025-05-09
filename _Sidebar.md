@@ -11,6 +11,14 @@
   <li>[[Expanded Menu]]</li>
   </ul></li>
 <li>[[Settings]]</li>
+  <ul>
+  <li>[[General Panel]]</li>
+  <li>[[Appearance Panel]]</li>
+  <li>[[Support Us Panel]]</li>
+  <li>[[Storage Panel]]</li>
+  <li>[[Ignore Panel]]</li>
+  <li>[[Advanced Panel]]</li>
+  </ul></li>
 <li>[[Bonus Features for the Mac App Store Version]]
   <ul>
   <li>[[Bonus Feature Menu Items]]</li>
