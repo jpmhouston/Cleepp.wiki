@@ -1,7 +1,7 @@
 Having entered Batch Clipboard’s *batch mode* and copied some clipboard
 items, each collected item will then be shown in the menu:
 
-[[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/Replay%20items%20menu.png|alt=Replay Items Menu]]
+[[https://github.com/jpmhouston/Cleepp/blob/forkmain/Designs/Cleepp/Normal%20menu,%20with%20batch.png|alt=Replay Items Menu]]
 
 The items remaining to paste are shows in the middle section of the Batch Clipboard menu.
 The item at the top is the most recent copied, the item at the bottom,
