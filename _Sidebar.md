@@ -10,7 +10,7 @@
   <li>[[Batch Mode Menu Items]]</li>
   <li>[[Expanded Menu]]</li>
   </ul></li>
-<li>[[Settings]]</li>
+<li>[[Settings]]
   <ul>
   <li>[[General Panel]]</li>
   <li>[[Appearance Panel]]</li>
