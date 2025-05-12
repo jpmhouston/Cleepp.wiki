@@ -39,5 +39,5 @@ when in *batch mode*, or from the history, see
 
 ---
 
-Previous: [[Bonus Features for the Mac App Store Version]]\
+Previous: [[Differences between GitHub and Mac App Store Versions]]\
 Next: [[Start Batch Mode From History]]
