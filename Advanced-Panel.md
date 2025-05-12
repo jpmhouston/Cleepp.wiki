@@ -5,4 +5,4 @@ Coming soon.
 ---
 
 Previous: [[Ignore Panel]]\
-Next: [[Bonus Features for the Mac App Store Version]]
+Next: [[Differences between GitHub and Mac App Store Versions]]
