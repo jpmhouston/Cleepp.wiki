@@ -19,7 +19,7 @@
   <li>[[Ignore Panel]]</li>
   <li>[[Advanced Panel]]</li>
   </ul></li>
-<li>[[Bonus Features for the Mac App Store Version]]
+<li>[[Differences between GitHub and Mac App Store Versions]]
   <ul>
   <li>[[Bonus Feature Menu Items]]</li>
   <li>[[Start Batch Mode From History]]</li>
