@@ -18,4 +18,4 @@ I remimplemnted a lot regarding the Maccy's menu and while I use some of the inh
 
 ---
 
-Go to [Main Batch Clipboard Documentation](https://github.com/jpmhouston/Cleepp/wiki/About-Batch-Clipboard-for-macOS)
+Go to the [[Main Batch Clipboard Documentation|About Batch Clipboard for macOS]]
