@@ -19,4 +19,4 @@ are greatly appreciated as well.
 
 ---
 
-Go to [Main Batch Clipboard Documentation](https://github.com/jpmhouston/Cleepp/wiki/About-Cleepp-for-macOS)
+Go to [Main Batch Clipboard Documentation](https://github.com/jpmhouston/Cleepp/wiki/About-Batch-Clipboard-for-macOS)
