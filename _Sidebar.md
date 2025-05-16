@@ -29,7 +29,6 @@
   <ul>
   <li>[[Turn Off Clipboard Monitoring]]</li>
   <li>[[Ignore Custom Copy Types]]</li>
-  <li>[[Advanced Settings Panel]]</li>
   </ul></li>
   <li>[[Privacy Policy]]</li>
 </ul>
