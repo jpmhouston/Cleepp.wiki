@@ -2,7 +2,6 @@ Most users won't need to use these features.
 
 - [[Turn Off Clipboard Monitoring]]
 - [[Ignore Custom Copy Types]]
-- [[Advanced Settings Panel]]
 
 ---
 
