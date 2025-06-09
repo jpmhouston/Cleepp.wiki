@@ -15,6 +15,7 @@ Batch Clipboard works on macOS Mojave 10.14 or higher. It is a fast native appli
 
 I humbly ask for your consideration of support, to myself by way of the in-app purchase of the App Store version, or with a [tip at buymeacoffee.com](https://www.buymeacoffee.com/bananameterlabs). *Also please consider supporting the original authors of [Maccy](https://maccy.app/) with a donation to them at their buymeacoffee [page](https://www.buymeacoffee.com/p0deje).*
 
+Made by [Bananameter Labs](https://bananameter.lol). Links to social accounts are on that company page.
 ---
 
 Next: [[The Basics|The Basics]]
