@@ -11,7 +11,7 @@ The app needs permission to control your computer: to monitor the clipboard and 
 Batch Clipboard works on macOS Mojave 10.14 or higher. It is a fast native application, is local only and never shares your clipboard history with anyone or transmits them to any online servers, is open source, and free to download on GitHub or the Mac App Store. (The App Store version has some additional features unlocked an in-app purchase, one-time US$3.99)
 
 - [Download from the Mac App Store](https://apps.apple.com/app/batch-clipboard/id6695729238)
-- [Download from GitHub](https://github.com/jpmhouston/Cleepp/releases/tag/v1.0.1)
+- [Download from GitHub](https://github.com/jpmhouston/Cleepp/releases/tag/v1.0.2)
 
 I humbly ask for your consideration of support, to myself by way of the in-app purchase of the App Store version, or with a [tip at buymeacoffee.com](https://www.buymeacoffee.com/bananameterlabs). *Also please consider supporting the original authors of [Maccy](https://maccy.app/) with a donation to them at their buymeacoffee [page](https://www.buymeacoffee.com/p0deje).*
 
