@@ -18,4 +18,12 @@ I remimplemnted a lot regarding the Maccy's menu and while I use some of the inh
 
 ---
 
-Go to the [[Main Batch Clipboard Documentation|About Batch Clipboard for macOS]]
+- [Home Page / About](https://batchclipboard.bananameter.lol)
+
+- [Documentation](http://batchclipboard.bananameter.lol/About-Batch-Clipboard-for-macOS/)
+
+- [Source code on GitHub](https://github.com/jpmhouston/Cleepp)
+
+---
+
+Batch Clipboard is made by [Bananameter Labs](https://bananameter.lol).
